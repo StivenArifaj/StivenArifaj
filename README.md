@@ -39,9 +39,9 @@
 
 <p align="center">
   <a href="https://github.com/StivenArifaj/ProtAI"><img src="assets/card-protai.svg" width="49%" alt="ProtAI: security and safety layer for AI agents" /></a>
+  <a href="https://stivenarifaj.com"><img src="assets/card-mediflow.svg" width="49%" alt="MediFlow: privacy-first, AI-assisted medication manager for iOS and Android" /></a>
   <a href="https://valegame.vercel.app/"><img src="assets/card-fincity.svg" width="49%" alt="Vale FinCity: gamified financial literacy for teens, 3rd place at STARTUP CITY 7" /></a>
-  <a href="https://github.com/StivenArifaj/Lead-Boost"><img src="assets/card-leadboost.svg" width="49%" alt="LeadBoost CRM: sales pipeline and analytics dashboard" /></a>
-  <a href="https://github.com/StivenArifaj/TripMaven"><img src="assets/card-tripmaven.svg" width="49%" alt="TripMaven: travel booking platform" /></a>
+  <a href="https://stivenarifaj.com"><img src="assets/card-portfolio.svg" width="49%" alt="stivenarifaj.com: immersive 3D portfolio built with Next.js, Three.js and GSAP" /></a>
 </p>
 
 ## 🐍 Contribution activity

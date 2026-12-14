@@ -107,9 +107,9 @@ open(f"{OUT}/terminal.svg", "w").write(term)
 # ---------- project cards ----------
 cards = {
     "protai": ("ProtAI", "AI SECURITY", ["Security &amp; safety layer for AI agents: policy", "engine, tool gateway, injection defense, DLP."], ["Python", "LLM Agents", "AI Safety"], V),
+    "mediflow": ("MediFlow", "MOBILE · AI", ["Privacy-first, AI-assisted medication manager", "for iOS &amp; Android: scan, schedule, remind."], ["Flutter", "Supabase", "ML Kit"], C),
     "fincity": ("Vale FinCity", "3RD · STARTUP CITY 7", ["Gamified financial literacy for teens: a virtual", "city, stock simulator and budgeting."], ["Flutter", "Dart", "Firebase"], P),
-    "leadboost": ("LeadBoost CRM", "WEB APP", ["Sales pipeline and analytics dashboard", "for tracking leads and deals."], ["React", "TypeScript", "Tailwind"], C),
-    "tripmaven": ("TripMaven", "WEB APP", ["Travel booking platform for flights", "and luxury hotels."], ["React", "TypeScript", "Tailwind"], "#FBBF24"),
+    "portfolio": ("stivenarifaj.com", "3D WEB", ["My portfolio: an immersive 3D site with", "WebGL scenes and scroll-driven motion."], ["Next.js", "Three.js", "GSAP"], "#FBBF24"),
 }
 for key, (name, tag, desc, tech, acc) in cards.items():
     W, H = 600, 230

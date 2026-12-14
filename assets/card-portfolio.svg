@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="stivenarifaj.com: My portfolio: an immersive 3D site with WebGL scenes and scroll-driven motion.">
+<title>stivenarifaj.com</title>
+<defs>
+  <radialGradient id="g1portfolio" cx="15%" cy="10%" r="60%"><stop offset="0" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2portfolio" cx="90%" cy="100%" r="55%"><stop offset="0" stop-color="#FF6B9D" stop-opacity=".25"/><stop offset="1" stop-color="#FF6B9D" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bdportfolio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".7"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".08"/><stop offset="1" stop-color="#FF6B9D" stop-opacity=".6"/></linearGradient>
+  <pattern id="dotsportfolio" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".07"/></pattern>
+  <filter id="glowportfolio" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="#030014"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="url(#dotsportfolio)"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="url(#g1portfolio)"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="url(#g2portfolio)"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="none" stroke="url(#bdportfolio)" stroke-width="1.5"/>
+<rect x="32" y="34" width="6" height="36" rx="3" fill="#FBBF24"><animate attributeName="opacity" values="1;.35;1" dur="2.5s" repeatCount="indefinite"/></rect>
+<text x="52" y="64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F5F3FF">stivenarifaj.com</text>
+<rect x="492" y="36" width="76" height="28" rx="14" fill="#FBBF24" fill-opacity=".14"/>
+<text x="530" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#FBBF24">3D WEB</text>
+<text x="32" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">My portfolio: an immersive 3D site with</text><text x="32" y="144" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">WebGL scenes and scroll-driven motion.</text>
+<rect x="32" y="172" width="89" height="30" rx="15" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".4"/><text x="76" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#FBBF24">Next.js</text><rect x="131" y="172" width="98" height="30" rx="15" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".4"/><text x="180" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#FBBF24">Three.js</text><rect x="239" y="172" width="62" height="30" rx="15" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".4"/><text x="270" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#FBBF24">GSAP</text>
+<text x="568" y="196" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#FBBF24">↗</text>
+</svg>

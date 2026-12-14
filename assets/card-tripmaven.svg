@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="TripMaven: Travel booking platform for flights and luxury hotels.">
+<title>TripMaven</title>
+<defs>
+  <radialGradient id="g1tripmaven" cx="15%" cy="10%" r="60%"><stop offset="0" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2tripmaven" cx="90%" cy="100%" r="55%"><stop offset="0" stop-color="#FF6B9D" stop-opacity=".25"/><stop offset="1" stop-color="#FF6B9D" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bdtripmaven" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".7"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".08"/><stop offset="1" stop-color="#FF6B9D" stop-opacity=".6"/></linearGradient>
+  <pattern id="dotstripmaven" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".07"/></pattern>
+  <filter id="glowtripmaven" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="#030014"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="url(#dotstripmaven)"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="url(#g1tripmaven)"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="url(#g2tripmaven)"/>
+<rect x="1" y="1" width="598" height="228" rx="22" fill="none" stroke="url(#bdtripmaven)" stroke-width="1.5"/>
+<rect x="32" y="34" width="6" height="36" rx="3" fill="#FBBF24"><animate attributeName="opacity" values="1;.35;1" dur="2.5s" repeatCount="indefinite"/></rect>
+<text x="52" y="64" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#F5F3FF">TripMaven</text>
+<rect x="483" y="36" width="85" height="28" rx="14" fill="#FBBF24" fill-opacity=".14"/>
+<text x="526" y="55" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#FBBF24">WEB APP</text>
+<text x="32" y="118" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">Travel booking platform for flights</text><text x="32" y="144" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#94A3B8">and luxury hotels.</text>
+<rect x="32" y="172" width="71" height="30" rx="15" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".4"/><text x="68" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#FBBF24">React</text><rect x="113" y="172" width="116" height="30" rx="15" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".4"/><text x="171" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#FBBF24">TypeScript</text><rect x="239" y="172" width="98" height="30" rx="15" fill="#FBBF24" fill-opacity=".1" stroke="#FBBF24" stroke-opacity=".4"/><text x="288" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#FBBF24">Tailwind</text>
+<text x="568" y="196" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#FBBF24">↗</text>
+</svg>

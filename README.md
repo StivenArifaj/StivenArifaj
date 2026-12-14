@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://stivenarifaj.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Building+AI+platforms+%26+LLM+agents;Shipping+mobile+apps+to+real+users;Designing+systems+that+hold+up+in+prod;Junior+AI+Engineer+%40+Datamax+Albania" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=900&color=E8A54B&center=true&vCenter=true&width=680&lines=Building+AI+platforms+%26+LLM+agents;Shipping+mobile+apps+to+real+users;Designing+systems+that+hold+up+in+prod;Junior+AI+Engineer+%40+Datamax+Albania" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://stivenarifaj.com"><img src="https://img.shields.io/badge/Portfolio-stivenarifaj.com-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=030014" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/stivenarifaj1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=030014" alt="LinkedIn" /></a>
-  <a href="mailto:stivenarifaj1@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-FF6B9D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=030014" alt="Email" /></a>
+  <a href="https://stivenarifaj.com"><img src="https://img.shields.io/badge/portfolio-stivenarifaj.com-E8A54B?style=flat-square&labelColor=0E1216" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/stivenarifaj1"><img src="https://img.shields.io/badge/linkedin-stivenarifaj1-1E252D?style=flat-square&labelColor=0E1216" alt="LinkedIn" /></a>
+  <a href="mailto:stivenarifaj1@gmail.com"><img src="https://img.shields.io/badge/email-stivenarifaj1@gmail.com-1E252D?style=flat-square&labelColor=0E1216" alt="Email" /></a>
 </p>
 
 <br/>
@@ -28,11 +28,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLM_Agents-A78BFA?style=flat-square" alt="LLM Agents" />
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/RAG-FF6B9D?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/AI_Safety-22D3EE?style=flat-square" alt="AI Safety" />
+  <img src="https://img.shields.io/badge/LLM_agents-1E252D?style=flat-square" alt="LLM agents" />
+  <img src="https://img.shields.io/badge/Claude_API-1E252D?style=flat-square" alt="Claude API" />
+  <img src="https://img.shields.io/badge/OpenAI_API-1E252D?style=flat-square" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/RAG-1E252D?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI_safety-1E252D?style=flat-square" alt="AI safety" />
 </p>
 
 ## Featured work
@@ -53,5 +53,3 @@
     <img src="https://raw.githubusercontent.com/StivenArifaj/StivenArifaj/output/snake-dark.svg" alt="Snake eating my contribution graph" />
   </picture>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,100:FF6B9D&height=120&section=footer" width="100%" alt="" />

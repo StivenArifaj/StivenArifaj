@@ -20,7 +20,7 @@
   <img src="assets/terminal.svg" width="88%" alt="whoami: Stiven Arifaj, Junior AI Engineer at Datamax Albania. Focus: AI platforms and LLM agents, mobile apps, systems." />
 </p>
 
-## ⚡ Stack
+## Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,tailwind&theme=dark" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Tailwind" /><br/>
@@ -35,7 +35,7 @@
   <img src="https://img.shields.io/badge/AI_Safety-22D3EE?style=flat-square" alt="AI Safety" />
 </p>
 
-## 🚀 Featured work
+## Featured work
 
 <p align="center">
   <a href="https://github.com/StivenArifaj/ProtAI"><img src="assets/card-protai.svg" width="49%" alt="ProtAI: security and safety layer for AI agents" /></a>
@@ -44,7 +44,7 @@
   <a href="https://stivenarifaj.com"><img src="assets/card-portfolio.svg" width="49%" alt="stivenarifaj.com: immersive 3D portfolio built with Next.js, Three.js and GSAP" /></a>
 </p>
 
-## 🐍 Contribution activity
+## Contribution activity
 
 <p align="center">
   <picture>

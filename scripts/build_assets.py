@@ -74,7 +74,7 @@ script = [
     ("out", [("→ ", P), ("Mobile apps people actually use", "#E2E8F0")]),
     ("out", [("→ ", P), ("Systems: backends, pipelines, the boring parts that matter", "#E2E8F0")]),
     ("cmd", "echo $STATUS"),
-    ("out", [("learning fast, shipping faster ", C), ("🚀", C)]),
+    ("out", [("learning fast, shipping faster", C)]),
 ]
 t, y, body, clips = 0.6, 108, "", ""
 for idx, (kind, val) in enumerate(script):
